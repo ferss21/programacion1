@@ -24,12 +24,12 @@ Repositorio de la materia Programación I. El curso comienza con análisis de pr
 | 10 | Programación funcional introductoria |
 | 11 | Orientación a objetos |
 | 12 | Herencia y polimorfismo |
-| 13 | Bases de datos: SQLite Cloud |
+| 13 | [Introducción a Django sin base de datos](semana_13_django/README.md) |
 | 14 | Integración del proyecto final |
 | 15 | Proyecto final |
 | 16 | Carga de notas |
 
-Las semanas 1, 2 y 14 se entregan por separado porque contienen material escrito de apoyo y no ejemplos de código. Este repositorio conserva las carpetas de semanas que ya existen, sin agregar nuevas semanas. La integración del proyecto final se trabaja con la guía de [proyecto_final](proyecto_final/README.md).
+Las semanas 1, 2 y 14 se entregan por separado como material escrito de apoyo. La integración del proyecto final se trabaja con la guía de [proyecto_final](proyecto_final/README.md).
 
 ## Actividades y evaluaciones
 

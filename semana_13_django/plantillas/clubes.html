@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lista de clubes</title>
+</head>
+<body>
+    <main>
+        <h1>Lista de clubes</h1>
+        <ul>
+            {% for club in clubes %}
+                <li><a href="{% url 'detalle_club' club.id %}">{{ club.nombre }}</a> — {{ club.dia }}</li>
+            {% empty %}
+                <li>No hay clubes disponibles.</li>
+            {% endfor %}
+        </ul>
+        <a href="{% url 'inicio' %}">Volver al inicio</a>
+    </main>
+</body>
+</html>
